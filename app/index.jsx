@@ -25,14 +25,14 @@ const Home = () => {
       <ContactInput addContactHandler={addContactHandler} />
 
       <View style={styles.listContainer}>
-        {/* <ScrollView>
+        { <ScrollView>
           {contactList.map((contact) => (
           <View key={contact.id} style={styles.contactItem}>
             <Text style={styles.contactName}>name - {contact.name}</Text>
             <Text style={styles.contactPhone}>phone - {contact.number}</Text>
           </View>
         ))}
-        </ScrollView> */}
+        </ScrollView> }
         <FlatList
           data={contactList}
           keyExtractor={(contact) => contact.id}
