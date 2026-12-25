@@ -33,6 +33,7 @@ const Home = () => {
           </View>
         ))}
         </ScrollView> */}
+        Hello brother this is test msg of merging.
         <FlatList
           data={contactList}
           keyExtractor={(contact) => contact.id}
